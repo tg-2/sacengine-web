@@ -1,0 +1,278 @@
+# sacengine's own texts in German, for languages in data with lang_german.wad.
+# Each line: English text = German text. A text that is missing here is shown in English.
+# To add a language, copy this file: the name is the one of its lang_*.wad (e.g. polish.txt for lang_polish.wad).
+# The file is in UTF-8. \n is a line break, lines that start with # are ignored.
+
+# Engine Options (short names: they have to fit next to the checkboxes and sliders)
+Engine Options = Engine-Optionen
+Capture mouse = Maus im Fenster halten
+Keeps the mouse inside the window (--capture-mouse). = Hält die Maus im Fenster (--capture-mouse).
+Focus on start = Fokus beim Start
+Brings the window to the front when a game starts (--focus-on-start). = Holt das Fenster nach vorn, wenn ein Spiel beginnt (--focus-on-start).
+Mute when inactive = Bei Inaktivität stumm
+No sounds and music while another window is active (--mute-when-inactive). = Kein Ton und keine Musik, solange ein anderes Fenster aktiv ist (--mute-when-inactive).
+Scale to fit = Bild einpassen
+Scales the image to fit the window (--scale-to-fit). = Passt die Bildgröße an das Fenster an (--scale-to-fit).
+Center viewport = Bild zentrieren
+Centers the image in the window (--center-viewport). = Zeigt das Bild in der Mitte des Fensters (--center-viewport).
+FreeType fonts = FreeType-Schriften
+High-resolution fonts (--freetype-fonts). = Hochauflösende Schriften (--freetype-fonts).
+Pixel-perfect menus = Pixelgenaue Menüs
+Menus and HUD drawn at their native size, then scaled with the menu filter (--pixel-perfect-forms). = Zeichnet Menüs und HUD in Originalgröße und skaliert sie anschließend mit dem Menüfilter (--pixel-perfect-forms).
+Objectives overlay = Missionsziele anzeigen
+Shows the mission objectives at the top left (--objectives-overlay). = Zeigt die Missionsziele oben links (--objectives-overlay).
+X-menu = X-Menü
+The X-menu around the cursor (--xmenu). = Das X-Menü um den Mauszeiger (--xmenu).
+HDR lighting = HDR-Beleuchtung
+The previous HDR environment and terrain lighting (--hdr). = Die frühere HDR-Beleuchtung von Umgebung und Gelände (--hdr).
+Dynamic lights = Dynamische Lichter
+Lights of creatures, buildings, effects and lava (--lights). = Licht von Kreaturen, Gebäuden, Effekten und Lava (--lights).
+NTT lighting = Objektbeleuchtung
+Lighting of the objects by the environment pass (--ntt-lighting). = Beleuchtet Objekte beim Berechnen der Umgebungsbeleuchtung (--ntt-lighting).
+Glow = Leuchten
+Glow around bright effects (--glow). = Lichtschein um helle Effekte (--glow).
+Ambient occlusion = Umgebungsverdeckung
+Screen-space ambient occlusion (--ssao). = Berechnet die Umgebungsverdeckung im Bildraum (SSAO) und schattiert so Ecken und Vertiefungen (--ssao).
+Map bottom = Kartenunterseite
+The underside of the map at its edges (--map-bottom). = Die Unterseite der Karte an ihren Rändern (--map-bottom).
+Fade distant plants = Ferne Pflanzen ausblenden
+Plants and other small decorations on the ground fade out with the distance, as in the original (--fade-widgets). = Pflanzen und andere kleine Bodendekorationen werden wie im Original mit zunehmender Entfernung ausgeblendet (--fade-widgets).
+Reduce flashing = Aufblitzen reduzieren
+The image only gets brighter slowly, for photosensitive players (--reduce-flashing). = Für lichtempfindliche Spieler wird das Bild nur langsam heller (--reduce-flashing).
+Lobby music = Musik in der Lobby
+Music of the menus in the lobby (--lobby-music). = Spielt die Menümusik auch in der Lobby (--lobby-music).
+Lobby tunnel = Tunnel in der Lobby
+The moving tunnel of the menus behind the lobby (--lobby-tunnel). = Zeigt den animierten Menütunnel im Hintergrund der Lobby (--lobby-tunnel).
+Scale = Skalierung
+Size of the window relative to the resolution; without Scale to fit also the scale of the image (--scale). = Legt die Fenstergröße im Verhältnis zur Auflösung fest. Ist "Bild einpassen" deaktiviert, wird auch das Bild entsprechend skaliert (--scale).
+Aspect distortion = Bildverzerrung
+Horizontal stretch of the 3D view (--aspect-distortion). = Streckt die 3D-Ansicht in der Breite (--aspect-distortion).
+Glow brightness = Leuchtstärke
+Brightness of the glow (--glow-brightness). = Helligkeit des Leuchtens (--glow-brightness).
+Cursor size = Zeigergröße
+Size of the cursor in pixels; Auto: scaled with the HUD (--cursor-size). = Größe des Mauszeigers in Pixeln. Bei "Auto" wird der Zeiger zusammen mit dem HUD skaliert (--cursor-size).
+X-menu hidden scale = X-Menü (ausg.): Größe
+Size of the X-menu's icons while it is hidden (--xmenu-hidden-scale). = Legt die Symbolgröße bei ausgeblendetem X-Menü fest (--xmenu-hidden-scale).
+Camera mouse speed = Kameratempo (Maus)
+Speed of the camera when it is turned with the mouse (--camera-mouse-sensitivity). = Legt fest, wie schnell sich die Kamera mit der Maus drehen lässt (--camera-mouse-sensitivity).
+Mouse wheel speed = Zoomtempo (Mausrad)
+Speed of the mouse wheel zoom (--mouse-wheel-sensitivity). = Tempo beim Zoomen mit dem Mausrad (--mouse-wheel-sensitivity).
+Window scroll X = Randscrollen X
+Speed of horizontal window scrolling (--window-scroll-x-factor). = Tempo beim waagerechten Scrollen am Fensterrand (--window-scroll-x-factor).
+Window scroll Y = Randscrollen Y
+Speed of vertical window scrolling (--window-scroll-y-factor). = Tempo beim senkrechten Scrollen am Fensterrand (--window-scroll-y-factor).
+Menu filter = Menüfilter
+How menus and the HUD are scaled to the screen: Sharp, Nearest or Linear (--form-filter). = Legt fest, wie Menüs und HUD an die Bildschirmgröße angepasst werden. Zur Auswahl stehen Scharf, Nächster Nachbar und Linear (--form-filter).
+Shadow resolution = Schattenauflösung
+Resolution of the shadow maps (--shadow-map-resolution). = Auflösung der Schattenkarten. Höhere Werte ergeben feinere Schatten (--shadow-map-resolution).
+Edit Resolutions = Liste bearbeiten
+Changes the list of resolutions (--resolution-options). = Ändert die Liste der Auflösungen (--resolution-options).
+Separated by commas, e.g. 1280x720,1920x1080 = Durch Kommas getrennt, z. B. 1280x720,1920x1080
+The resolutions to choose from (--resolution-options). = Die Auflösungen, die zur Auswahl stehen (--resolution-options).
+Not a resolution: %s = Keine Auflösung: %s
+Language = Sprache
+Language of the texts, from the installed language files (--text-folder). = Textsprache. Die verfügbaren Sprachen richten sich nach den installierten Sprachdateien (--text-folder).
+Voices = Sprachausgabe
+Language of the voices; Automatic: as the texts if there are any (--voice-folder). = Sprache der Sprachausgabe. Bei "Automatisch" wird die Textsprache verwendet, sofern dafür Sprachaufnahmen vorliegen (--voice-folder).
+
+# values in the Engine Options
+Auto = Auto
+Sharp = Scharf
+Nearest = Nächster Nachbar
+Linear = Linear
+Automatic = Automatisch
+Default = Standard
+
+# Campaign Options (list of the custom campaigns)
+Campaign Options = Kampagnenoptionen
+How the custom campaigns are played. = Wie die eigenen Kampagnen gespielt werden.
+Warlord bot for enemy wizards = Warlord-Bot für feindliche Zauberer
+A stronger opponent (--custom-campaign-warlords) = Ein stärkerer Gegner (--custom-campaign-warlords)
+Lobby before every mission = Lobby vor jeder Mission
+Shows who plays the other wizards of the map (--custom-campaign-lobby) = Zeigt, wer die anderen Zauberer der Karte spielt (--custom-campaign-lobby)
+Multiplayer lobby = Mehrspieler-Lobby
+The saved wizard of this campaign was not found on this computer. = Der gespeicherte Zauberer dieser Kampagne wurde auf diesem Computer nicht gefunden.
+Other players can join and play the other wizards (--custom-campaign-multiplayer) = Andere Spieler können beitreten und die anderen Zauberer spielen (--custom-campaign-multiplayer)
+This is given by the mission of the campaign. = Das ist durch die Mission der Kampagne vorgegeben.
+Any slot: on = Platzwahl: frei
+Any slot: off = Platzwahl: fest
+If this is on, everyone may take any slot. Otherwise only the players of the recording get their own slots. = Wenn dies an ist, dürfen alle jeden Platz nehmen. Sonst erhalten nur die Spieler der Aufnahme ihre eigenen Plätze.
+%s (was %s) = %s (vorher %s)
+This is given by the recording. = Das ist durch die Aufnahme vorgegeben.
+Play From Here = Ab hier spielen
+Plays on from this point of the replay, alone or with others = Spielt ab dieser Stelle der Aufnahme weiter, allein oder mit anderen
+Continues at %s (frame %s) = Geht weiter bei %s (Bild %s)
+Campaign = Kampagne
+Waiting for the next mission... = Warten auf die nächste Mission...
+
+# Save Game and Load Game (below the description of a saved game)
+Saved with another version. = Mit einer anderen Version gespeichert.
+Can only be loaded from the main menu. = Kann nur vom Hauptmenü aus geladen werden.
+
+# Load Game: recorded games
+Replays = Aufzeichnungen
+Watch recorded games = Aufgezeichnete Partien ansehen
+Play = Abspielen
+Watch the chosen replay = Die gewählte Aufzeichnung ansehen
+Delete = Löschen
+Delete the chosen replay = Die gewählte Aufzeichnung löschen
+Delete this replay? = Diese Aufzeichnung löschen?
+Duration: %s = Dauer: %s
+%s (computer) = %s (Computer)
+Computer = Computer
+The map is missing. = Die Karte fehlt.
+This replay cannot be read. = Diese Aufzeichnung kann nicht gelesen werden.
+Recorded with another version of the game (%s), it may not play correctly. = Mit einer anderen Version des Spiels aufgezeichnet (%s), sie wird eventuell nicht richtig wiedergegeben.
+This replay is from another version of the game (%s) and cannot be played. = Diese Aufzeichnung stammt aus einer anderen Version des Spiels (%s) und kann nicht abgespielt werden.
+Record games = Partien aufzeichnen
+Saves a replay of every game you play (--record-games) = Speichert eine Aufzeichnung jeder Partie, die Sie spielen (--record-games)
+No replays found. = Keine Aufzeichnungen gefunden.
+No replays found. Turn on Record games to save a replay of every game you play. = Keine Aufzeichnungen gefunden. Mit "Partien aufzeichnen" wird eine Aufzeichnung jeder Partie gespeichert, die Sie spielen.
+The folder %s cannot be created. = Der Ordner %s kann nicht erstellt werden.
+
+# Keyboard options: commands that the original has no name for (a number follows after #)
+Quick Save = Schnellspeichern
+Quick Load = Schnellladen
+Gamma Correction + = Gammakorrektur +
+Gamma Correction - = Gammakorrektur -
+Taunt # = Spottspruch #
+or = oder
+Cast creation spell # = Erschaffungszauber #
+Cast spell # = Zauberspruch #
+Move Up = Nach oben bewegen
+Move Down = Nach unten bewegen
+Camera Move Forward = Kamera vorwärts
+Camera Move Backward = Kamera rückwärts
+Camera Move Up = Kamera nach oben
+Camera Move Down = Kamera nach unten
+Reset all key bindings to the default? = Alle Tastenzuordnungen zurücksetzen?
+
+# in the game (%s: a name or number, the order has to stay the same)
+Allied soul = Verbündete Seele
+[Esc: dismiss] = [Esc: ausblenden]
+Player Wizard = Zauberer des Spielers
+Familiar = Vertrauter
+Sage = Weiser
+Allies = Verbündete
+Enemies = Feinde
+Observers = Zuschauer
+Everyone = Alle
+Anonymous = Anonym
+and = und
+%s's = %s
+%s kills required = Erforderliche Kills: %s
+%s Manaliths required = Erforderliche Manalithen: %s
+%s souls required = Erforderliche Seelen: %s
+%s kills: %s = Kills von %s: %s
+%s Manaliths: %s = Manalithen von %s: %s
+%s souls: %s = Seelen von %s: %s
+
+# starting and leaving games
+Failed to start game. = Das Spiel konnte nicht gestartet werden.
+Game aborted. = Spiel abgebrochen.
+Finding game... = Spiel wird gesucht ...
+Joining game... = Beitritt zum Spiel ...
+Joined = Beigetreten
+The game is too slow (more than %s seconds per frame). = Das Spiel läuft zu langsam (mehr als %s Sekunden pro Bild).
+Searching for games... = Suche nach Spielen ...
+Cannot search for games: %s = Die Suche nach Spielen ist nicht möglich: %s
+
+# connection to a dedicated server
+Connecting... = Verbindung wird hergestellt ...
+Connection failed: %s = Verbindung fehlgeschlagen: %s
+The connection to the server was lost. = Die Verbindung zum Server wurde unterbrochen.
+The server does not answer. = Der Server antwortet nicht.
+This is only possible on a dedicated server. = Das geht nur auf einem dedizierten Server.
+Wait until the other recording has arrived. = Bitte warten, bis die andere Aufzeichnung vollständig eingegangen ist.
+The recording was saved to '%s'. = Die Aufzeichnung wurde als '%s' gespeichert.
+The recording cannot be saved: %s = Die Aufzeichnung kann nicht gespeichert werden: %s
+Room: %s = Raum: %s
+*to %s* %s = *an %s* %s
+Running = Läuft
+Lobby = Lobby
+Host = Spielleiter
+Players = Spieler
+
+# lobby
+Observer = Zuschauer
+Random = Zufall
+Custom = Eigene
+Persephone = Persephone
+Pyro = Pyro
+James = James
+Stratos = Stratos
+Charnel = Charnel
+Computer = Computer
+Scenario = Szenario
+Random gods = Zufällige Götter
+Shuffle altars = Altäre mischen
+Shuffle slots = Plätze mischen
+Save replay = Aufzeichnung speichern
+The server saves a replay = Der Server speichert eine Aufzeichnung
+The server saves a replay, if all players agree = Der Server speichert eine Aufzeichnung, wenn alle Spieler zustimmen
+Replay not saved, declined by %s = Aufzeichnung nicht gespeichert, abgelehnt von %s
+Choose a map first (/map name). = Zuerst eine Karte auswählen (/map Name).
+Not ready yet: %s = Noch nicht bereit: %s
+Some players are still connecting or downloading the map. = Einige Spieler stellen noch die Verbindung her oder laden die Karte herunter.
+
+# search for an earlier command in the chat boxes (Ctrl+R), followed by what is searched and the command
+search = Suche
+not found = nicht gefunden
+
+# lobby: answers to commands (the commands and their options, e.g. on, off, skirmish, are not translated)
+Commands: /ready, /observe, /me text, /kick name, /whisper name text. = Befehle: /ready, /observe, /me Text, /kick Name, /whisper Name Text.
+/report name reason (to the moderators of a dedicated server). = /report Name Grund (an die Moderatoren eines dedizierten Servers).
+Settings (the other players propose them, the host uses /accept): = Einstellungen (Mitspieler können Änderungen vorschlagen, der Spielleiter kann sie mit /accept annehmen):
+/ffa, /1v1, /2v2, /2v3, /5ffa etc. (teams and number of slots), = /ffa, /1v1, /2v2, /2v3, /5ffa usw. (Teams und Anzahl der Plätze),
+/bots [n] [shiny|warlord], /swap name name (or numbers of slots), = /bots [n] [shiny|warlord], /swap Name Name (oder Platznummern),
+/observe name, /open, /close (the open slots), /start, = /observe Name, /open, /close (die offenen Plätze), /start,
+/map name, /shuffle, /mode skirmish|slaughter n|domination n|harvest n, = /map Name, /shuffle, /mode skirmish|slaughter n|domination n|harvest n,
+/slaughter n, /domination n, /soulharvest n, = /slaughter n, /domination n, /soulharvest n,
+/souls n, /level n, /minlevel n, /maxlevel n, /xp x, = /souls n, /level n, /minlevel n, /maxlevel n, /xp x,
+/aidamage x, /friendlydamage x, /gibchance x, = /aidamage x, /friendlydamage x, /gibchance x,
+switches (on, off, or nothing to switch): /randomaltar, /randomgods, = Schalter (on zum Einschalten, off zum Ausschalten, ohne Angabe zum Umschalten): /randomaltar, /randomgods,
+/friendlyfire, /alliedsouls, /alliedvision, /bluesouls, /alwaysgib, = /friendlyfire, /alliedsouls, /alliedvision, /bluesouls, /alwaysgib,
+/creatures, /mapsouls, /observers, /observerchat, /spellbooks, = /creatures, /mapsouls, /observers, /observerchat, /spellbooks,
+/savereplay (on a dedicated server, unless a player uses /allowreplay off). = /savereplay (auf einem dedizierten Server, sofern kein Spieler /allowreplay off verwendet).
+/preset save name (these settings), /preset name (host: loads them), /preset (list). = /preset save Name (Einstellungen speichern), /preset Name (als Spielleiter laden), /preset (Liste).
+Error: %s = Fehler: %s
+Unknown command %s (/help: list of commands) = Unbekannter Befehl %s (/help: Liste der Befehle)
+Usage: /allowreplay on|off = Verwendung: /allowreplay on|off
+Usage: /map name = Verwendung: /map Name
+Usage: /swap name name (or the number of a slot instead of a name) = Verwendung: /swap Name Name (statt eines Namens ist auch eine Platznummer möglich)
+Usage: /bots [number] [shiny|warlord] = Verwendung: /bots [Anzahl] [shiny|warlord]
+Usage: /mode skirmish|slaughter n|domination n|harvest n = Verwendung: /mode skirmish|slaughter n|domination n|harvest n
+Usage: /preset save name = Verwendung: /preset save Name
+Usage: %s [number] = Verwendung: %s [Zahl]
+Usage: %s [on|off] = Verwendung: %s [on|off]
+Usage: %s number = Verwendung: %s Zahl
+There is no map named %s. = Es gibt keine Karte namens %s.
+Several maps fit %s: %s = Mehrere Karten passen zu %s: %s
+There is no player named %s. = Es gibt keinen Spieler namens %s.
+There is no other player named %s. = Es gibt keinen anderen Spieler namens %s.
+There is no other player whose name starts the message. = Die Nachricht beginnt nicht mit dem Namen eines anderen Spielers.
+There is no other player whose name is given. = Es wurde kein Name eines anderen Spielers angegeben.
+Only the host can accept a proposal. = Nur der Spielleiter kann einen Vorschlag annehmen.
+There is no proposal. = Es gibt keinen Vorschlag.
+The teams of a scenario cannot be changed. = Die Teams eines Szenarios können nicht geändert werden.
+The game type of a scenario cannot be changed. = Der Spieltyp eines Szenarios kann nicht geändert werden.
+The map only has room for %s players. = Die Karte hat nur Platz für %s Spieler.
+The teams are for %s players, but the map only has room for %s. = Die Teams sind für %s Spieler ausgelegt, aber die Karte bietet nur Platz für %s.
+Computer players need a slot of the game with an altar. = Computerspieler benötigen einen Spielerplatz mit Altar.
+Observers are not allowed (/observers on). = Zuschauer sind nicht erlaubt (/observers on).
+Presets: %s = Vorlagen: %s
+There are no presets. /preset save name: saves the settings of this lobby. = Es gibt noch keine Vorlagen. Mit /preset save Name lassen sich die Einstellungen dieser Lobby speichern.
+The name of a preset has at most %s letters, digits, spaces, - and _. = Vorlagennamen dürfen höchstens %s Zeichen lang sein. Erlaubt sind Buchstaben, Ziffern, Leerzeichen, Bindestriche und Unterstriche.
+Saved the preset %s (the settings without the map). = Vorlage %s gespeichert (Einstellungen ohne Karte).
+Replaced the preset %s (the settings without the map). = Vorlage %s ersetzt (Einstellungen ohne Karte).
+There is no preset named %s. /preset: list of presets. = Es gibt keine Vorlage namens %s. /preset: Liste der Vorlagen.
+Only the host can load a preset. = Nur der Spielleiter kann eine Vorlage laden.
+Unknown command in the preset: %s = Unbekannter Befehl in der Vorlage: %s
+Buffering... %s% = Wird berechnet... %s%
+10 seconds back (Page Up, with Shift one minute) = 10 Sekunden zurück (Bild auf, mit Umschalt eine Minute)
+Play backwards (R) = Rückwärts abspielen (R)
+Pause (Space; , and . show single frames) = Pause (Leertaste; , und . zeigen einzelne Bilder)
+Play (Space) = Abspielen (Leertaste)
+10 seconds forward (Page Down, with Shift one minute) = 10 Sekunden vor (Bild ab, mit Umschalt eine Minute)
+Slower ([, Backspace: normal speed) = Langsamer ([, Rücktaste: normales Tempo)
+Faster (], Backspace: normal speed) = Schneller (], Rücktaste: normales Tempo)
